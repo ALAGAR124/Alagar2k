@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medical Camp Registration</title>
+    <link rel="stylesheet" href="aj.css">
+</head>
+<body>
+    <header class="header">
+        <img src="bg2.png"class="logo-img">
+            <nav class="navigation">
+                <a href="index.html">Home</a>
+                <a href="Service.html">Services</a>
+                <a href="register.html">Register</a>
+                <a href="donate.html">Donate</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact </a>
+            </nav>
+        </header><br>
+        <div class="reg1">
+<div class="container">
+ <form id="regForm">
+    <h2>Patient Registration</h2>
+    <label>Full Name</label>
+    <input type="text" id="name" required>
+    <label>Age</label>
+    <input type="number" id="age" required>
+        <tr><td><label for="Gen"></td>
+                <td>Gender</td>
+                <td><input type="radio" name="Gen" value="male">Male</td>
+               <td><input type="radio" name="Gen" value="female">Female</td>
+                <td><input type="radio" name="Gen" value="other">Other</td>
+                </tr>
+    <label>Mobile Number</label>
+    <input type="text" id="mobile" required>
+    <label>Checkup Type</label>
+    <select id="checkup" required>
+        <option value="">Select</option>
+        <option>General</option>
+        <option>Eye</option>
+        <option>Dental</option>
+        <option>BP / Sugar</option>
+    </select>
+    <button type="submit">Register</button>
+</form>
+</div>
+<div class="table1">
+<table id="patientTable" border="1">
+     <thead> 
+        <tr>
+             <th>Name</th>
+              <th>Age</th> 
+              <th>Gender</th> 
+              <th>Mobile</th> 
+              <th>Checkup Type</th> 
+            </tr>
+         </thead>
+            <tbody> 
+               </tbody> 
+            </table>
+
+</div>
+<script src="aj1.js"></script>
+</body>
+</html>
